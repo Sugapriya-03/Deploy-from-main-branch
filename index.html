@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sugapriya M - AI & Full-Stack Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVIGATION BAR -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <div class="logo">Sugapriya M</div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#internships">Internships</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <div></div><div></div><div></div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ASTEROID BACKGROUND -->
+  <canvas id="asteroid-canvas"></canvas>
+
+  <!-- HERO SECTION -->
+  <div class="hero">
+    <h1>Sugapriya M</h1>
+    <h2 id="typed-text"></h2>
+    <p>Aspiring AI innovator and Full-Stack developer, currently interning as an AI analyst, building intelligent applications, AI agents, and LLMs that turn ideas into real-world solutions.</p>
+    <button>Get in touch</button>
+  </div>
+
+  <!-- ABOUT ME -->
+  <div class="section" id="about">
+    <h3>About Me</h3>
+    <p>I am an AI & Full-Stack Developer with a background in biotechnology and bioinformatics, currently working as an AI Analyst Intern building LLM-driven applications, AI agents, and machine learning systems. I specialize in creating end-to-end AI solutions, from data processing and model inference to interactive web applications.My skill set includes Python, machine learning, deep learning frameworks, and modern web technologies, along with hands-on experience in LLMs, prompt engineering, APIs, vector databases, and RAG-based systems. With a strong foundation in data analysis and scientific workflows, I focus on developing scalable, intelligent, and real-world AI products.</p>
+  </div>
+
+  <!-- EDUCATION -->
+  <div class="section" id="education">
+    <h3>Education</h3>
+    <ul>
+      <li><strong>B.Tech Industrial Biotechnology</strong> | Government College of Technology, Coimbatore | 2020–2024 | CGPA: 8.12</li>
+    </ul>
+  </div>
+
+  <!-- INTERNSHIPS -->
+  <div class="section" id="internships">
+    <h3>Internships & Experience</h3>
+    <ul id="internships-list"></ul>
+  </div>
+
+  <!-- PROJECTS -->
+  <div class="section" id="projects">
+    <h3>Projects</h3>
+  </div>
+
+  <!-- SKILLS -->
+  <div class="section" id="skills">
+    <h3>Skills</h3>
+    <div class="skill">
+      <span>Python</span>
+      <div class="skill-bar"><div class="skill-fill"></div></div>
+    </div>
+    <div class="skill">
+      <span>JavaScript</span>
+      <div class="skill-bar"><div class="skill-fill"></div></div>
+    </div>
+    <div class="skill">
+      <span>C</span>
+      <div class="skill-bar"><div class="skill-fill"></div></div>
+    </div>
+    <div class="skill">
+      <span>Flutter</span>
+      <div class="skill-bar"><div class="skill-fill"></div></div>
+    </div>
+    <div class="skill">
+      <span>LLM</span>
+      <div class="skill-bar"><div class="skill-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- CONTACT -->
+  <div class="section" id="contact">
+    <h3>Contact Me</h3>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required><br><br>
+      <input type="email" id="email" placeholder="Your Email" required><br><br>
+      <textarea id="message" placeholder="Your Message" required></textarea><br><br>
+      <button type="submit">Send Message</button>
+    </form>
+    <p id="response"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
